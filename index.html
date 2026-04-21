@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oscar's Company Kenya</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo-container">
+            <div class="os-circle">OS</div>
+            <div style="font-weight:bold;">Oscar's Company <span style="color:#00FF42;">Kenya</span></div>
+        </div>
+        <div class="nav-links" class="active">
+          <button class="btn-neon">
+            <a href="index.html">Home</a>
+          </button> 
+          <button class="btn-neon">
+            <a href="shopping.html">Shop</a>
+          </button>
+          <button class="btn-neon">
+            <a href="about.html">About</a>
+          </button>
+          <button class="btn-neon">
+            <a href="contact.html">Contact</a>
+          </button>
+        </div>
+    </nav>
+
+    
+    <div class="page-hero">
+        <div class="glass-box" style="text-align:center;">
+            <h1>Elegance and Comfort Reimagined</h1>
+            <p>Welcome to Oscar's Company Kenya. We are more than just a furniture store; we are architects of your lifestyle. Based in the vibrant city of Nairobi, we specialize in curating an elite collection of functional and aesthetic furniture. Our vision is to bridge the gap between modern architectural trends and the timeless durability required for Kenyan households.</p>
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        :root {
+            --neon-green: #00FF42;
+            --dark-border: #004d14;
+            --glass-shine: rgba(255, 255, 255, 0.2);
+        }
+
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            background: #0a0a0a; /* Matches your website theme */
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* The 3D 3-Layered "O" */
+        .logo-o {
+            position: relative;
+            width: 120px;
+            height: 140px;
+            border-radius: 50%;
+            background: transparent;
+            /* Creating the 3D 'Wall' thickness */
+            border: 15px solid var(--neon-green);
+            box-shadow: 
+                inset 0 0 20px rgba(0,0,0,0.8), /* Interior Depth */
+                0 0 15px var(--neon-green),     /* Core Glow */
+                0 10px 25px rgba(0,0,0,0.9);    /* Bottom Shadow */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* The "Hole" you can see through */
+        .logo-o::after {
+            content: "";
+            width: 70%;
+            height: 75%;
+            border-radius: 50%;
+            background: #0a0a0a; /* Matches background to simulate a hole */
+            box-shadow: inset 0 5px 15px rgba(255,255,255,0.1);
+        }
+
+        /* Glass Tiling Effect Overlay */
+        .glass-texture {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(0, 255, 66, 0.1) 10px,
+                rgba(0, 255, 66, 0.1) 11px
+            );
+            pointer-events: none;
+        }
+
+        /* Text Styling */
+        .logo-text {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .main-title {
+            color: white;
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0;
+            text-shadow: 0 0 10px var(--neon-green);
+        }
+
+        .sub-title {
+            color: var(--neon-green);
+            font-size: 0.8rem;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-top: -5px;
+            opacity: 0.8;
+        }
+
+        /* Adding a floating animation to match your furniture images */
+        .logo-o {
+            animation: floatLogo 4s ease-in-out infinite;
+        }
+
+        @keyframes floatLogo {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo-container">
+        <div class="logo-o">
+            <div class="glass-texture"></div>
+        </div>
+
+        <div class="logo-text">
+            <h1 class="main-title">Oscar's</h1>
+            <div class="sub-title">Company Limited</div>
+        </div>
+    </div>
+
+</body>
+</html>
+            <p style="margin-top:20px;">Every piece in our catalog is meticulously inspected to ensure it meets our rigorous standards for material quality and ergonomic design. Access many items from our Company and 24/7 support.</p>
+            <a href="shopping.html" class="btn-neon">Start Shopping Now</a>
+        </div>
+    </div>
+
+    <canvas id="wobble-footer"></canvas>
+    <footer style="background:#000; padding:40px; text-align:center;">
+        <p>&copy; 2026 Oscar's Company Nairobi-Kenya. Premium Furniture Solutions.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <a href="https://wa.me/254700000000?text=Hello%20Oscar's%20Company,%20I'm%20interested%20in%20your%20furniture!" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span>Chat with Company</span>
+</a>
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366; /* WhatsApp Green */
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 9999; /* Ensure it stays above the wobble animation */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.whatsapp-float i {
+    font-size: 24px; /* The real WhatsApp logo size */
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) translateY(-5px);
+    background-color: #128c7e;
+    box-shadow: 0 0 20px #00FF42; /* Luminous green glow from your theme */
+}
+
+/* Subtle pulse animation to draw attention */
+@keyframes wa-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.whatsapp-float {
+    animation: wa-pulse 3s infinite ease-in-out;
+}
+</style>
+</body>
+</html>

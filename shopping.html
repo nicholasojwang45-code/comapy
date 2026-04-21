@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oscar's Company Kenya</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo-container">
+            <div class="os-circle">OS</div>
+            <div style="font-weight:bold;">Oscar's Company <span style="color:#00FF42;">Kenya</span></div>
+        </div>
+        <div class="nav-links">
+           <button class="btn-neon">
+            <a href="index.html">Home</a>
+          </button> 
+          <button class="btn-neon">
+            <a href="shopping.html">Shop</a>
+          </button>
+          <button class="btn-neon">
+            <a href="about.html">About</a>
+          </button>
+          <button class="btn-neon">
+            <a href="contact.html">Contact</a>
+          </button>
+        </div>
+    </nav>
+
+    
+    <div class="page-hero">
+        <div class="glass-box">
+            <h1 style="text-align:center;">Premium Collection</h1>
+            <p style="text-align:center;">Our catalog features a wide array of 
+                premium furniture sourced for the sophisticated Nairobi home.
+                 From ergonomic executive chairs to plush, high-density velvet sofas, 
+                 every item is built to last.</p>
+                 <p>These are some of Our Products; youn can <a href="contact.html"><i>📞Contact Us</i></a> for more information.</p>
+            <div class="grid">
+                <div class="card"><img src="images.html/image copy 4.png"><div style="padding:20px;"><h3>Emerald Sofa</h3><p style="color:#00FF42;">KSh 45,000</p></div></div>
+                <div class="card"><img src="images.html/image copy 5.png"><div style="padding:20px;"><h3>Executive Chair</h3><p style="color:#00FF42;">KSh 18,500</p></div></div>
+                <div class="card"><img src="images.html/image copy 6.png"><div style="padding:20px;"><h3>Glass Desk</h3><p style="color:#00FF42;">KSh 28,000</p></div></div>
+                <div class="card"><img src="images.html/image copy.png"><div style="padding:20px;"><h3>Royal Bed</h3><p style="color:#00FF42;">KSh 85,000</p></div></div>
+                <div class="card"><img src="images.html/image copy 2.png"><div style="padding:20px;"><h3>Oak Table</h3><p style="color:#00FF42;">KSh 55,000</p></div></div>
+                <div class="card"><img src="images.html/image copy 3.png"><div style="padding:20px;"><h3>Nordic Lounge</h3><p style="color:#00FF42;">KSh 22,000</p></div></div>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="wobble-footer"></canvas>
+    <footer style="background:#000; padding:40px; text-align:center;">
+        <p>&copy; 2026 Oscar's Company Nairobi-Kenya. Premium Furniture Solutions.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <a href="https://wa.me/254789307829?text=Hello%20Oscar's%20Company,%20I'm%20interested%20in%20your%20furniture!" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span>Chat with Company</span>
+</a>
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366; /* WhatsApp Green */
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 9999; /* Ensure it stays above the wobble animation */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.whatsapp-float i {
+    font-size: 24px; /* The real WhatsApp logo size */
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) translateY(-5px);
+    background-color: #128c7e;
+    box-shadow: 0 0 20px #00FF42; /* Luminous green glow from your theme */
+}
+
+/* Subtle pulse animation to draw attention */
+@keyframes wa-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.whatsapp-float {
+    animation: wa-pulse 3s infinite ease-in-out;
+}
+</style>
+</body>
+</html>

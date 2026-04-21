@@ -1,0 +1,169 @@
+:root {
+    --neon-green: #00FF42;
+    --dark-bg: #0a0a0a;
+    --glass-panel: rgba(20, 20, 20, 0.85);
+    --text-white: #ffffff;
+    --text-dim: #b0b0b0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-white);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Header & Nav */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(0, 0, 0, 0.9);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+
+.logo-container { display: flex; align-items: center; gap: 10px; }
+.os-circle {
+    background: var(--neon-green);
+    color: black;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 900;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--neon-green); }
+
+/* Main Wrapper with Background */
+.page-hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 60px 8%;
+    display: flex;
+    flex-direction: column;
+}
+
+.glass-box {
+    background: var(--glass-panel);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 40px;
+}
+
+h1, h2 { color: var(--neon-green); margin-bottom: 20px; }
+p { line-height: 1.8; color: var(--text-dim); margin-bottom: 20px; font-size: 1.1rem; }
+
+/* Buttons */
+.btn-neon {
+    background: var(--neon-green);
+    color: black;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-neon:hover {
+    box-shadow: 0 0 20px var(--neon-green);
+    transform: translateY(-3px);
+}
+
+/* Floating Image Container */
+.floating-img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    margin: 20px auto;
+    display: block;
+}
+
+/* Product Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(40,40,40,0.6);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover { border: 1px solid var(--neon-green); }
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Wobble Canvas Area */
+#wobble-footer {
+    width: 100%;
+    height: 120px;
+    background: transparent;
+}
+
+/* Base Button Style */
+.btn-neon {
+    background-color: #00FF42; /* Your signature Neon Green */
+    color: #000000;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Smooth bounce effect */
+    display: inline-block;
+}
+
+/* The Hover State */
+.btn-neon:hover {
+    background-color: #000000; /* Invert the background to black */
+    color: #00FF42;            /* Turn text to neon green */
+    border-color: #00FF42;     /* Add a green border */
+    
+    /* The Neon Glow Effect */
+    box-shadow: 0 0 10px #00FF42, 
+                0 0 30px #00FF42, 
+                0 0 60px rgba(0, 255, 66, 0.4);
+    
+    transform: scale(1.1) translateY(-5px); /* Grow and float up */
+}
+
+/* Optional: Active/Click State */
+.btn-neon:active {
+    transform: scale(0.95); /* Shrinks slightly when clicked */
+}

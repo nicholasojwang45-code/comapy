@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head><title>Legal | Oscar's</title><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="page-wrapper">
+        
+<nav>
+    <div style="display:flex; align-items:center; gap:15px;">
+        <div class="os-circle">OS</div>
+        <div class="brand-name">OSCAR'S <span>KENYA</span></div>
+    </div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shopping.html">Collection</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Connect</a>
+    </div>
+</nav>
+
+        <div class="content-area">
+            <div class="glass-panel" style="max-width:900px; margin:0 auto;">
+                <h1>Privacy Policy & Business Ethics</h1>
+                <p>In an era where digital privacy is paramount, Oscar's Company Kenya takes the protection of your personal information with the utmost seriousness. When you interact with our platform, we collect only the data necessary to provide you with a seamless shopping experience. This includes your shipping address, contact details for delivery updates, and preference data to show you the most relevant furniture styles.</p>
+                
+                <h2>Transparency and Trust</h2>
+                <p>We do not, under any circumstances, sell your data to third-party marketing firms. Our servers are protected by industrial-grade encryption, and our payment gateways are PCI-DSS compliant, ensuring that your financial transactions in Kenya are as secure as a bank vault. We believe that trust is earned through transparency, which is why our data usage policies are always written in plain language, free from confusing legal jargon.</p>
+                
+                <h2>Terms of Service & Delivery</h2>
+                <p>All purchases made through our platform are subject to our standard delivery agreement. For customers within the Nairobi Metropolitan area, we offer a 24-hour delivery guarantee for items currently in stock. For custom-built furniture, please allow for a 14-day production window. We offer a comprehensive 7-day satisfaction guarantee; if your piece arrives with any manufacturing defect, we will replace it immediately at no additional cost to you.</p>
+            </div>
+        </div>
+        
+<canvas id="wobble-canvas"></canvas>
+<footer>
+    <div style="display:flex; justify-content:center; gap:30px; margin-bottom:20px;">
+        <a href="legal.html" style="color:var(--text-dim); text-decoration:none;">Privacy</a>
+        <a href="legal.html" style="color:var(--text-dim); text-decoration:none;">Terms</a>
+    </div>
+    <p>&copy; 2024 Oscar's Company. Crafting Elegance in Nairobi.</p>
+</footer>
+
+<script>
+const canvas = document.getElementById('wobble-canvas');
+const ctx = canvas.getContext('2d');
+let width, height, pixels;
+let offset = 0;
+
+function resize() {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = 150;
+}
+
+function draw() {
+    ctx.clearRect(0, 0, width, height);
+    ctx.beginPath();
+    ctx.moveTo(0, height);
+    
+    for (let x = 0; x <= width; x++) {
+        // Create a wave effect using sine and cosine
+        const y = Math.sin(x * 0.005 + offset) * 20 + 
+                  Math.cos(x * 0.01 + offset * 0.5) * 10 + (height / 2);
+        ctx.lineTo(x, y);
+    }
+    
+    ctx.lineTo(width, height);
+    ctx.closePath();
+    ctx.fillStyle = '#00FF42';
+    ctx.globalAlpha = 0.3;
+    ctx.fill();
+    
+    offset += 0.05;
+    requestAnimationFrame(draw);
+}
+
+window.addEventListener('resize', resize);
+resize();
+draw();
+</script>
+
+    </div>
+</body>
+</html>
